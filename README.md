@@ -25,7 +25,7 @@ Third-party figures, photographs, and archival source material remain subject to
 Historical source material includes declassified Westinghouse documentation available through the University of North Texas Digital Library:
 https://digital.library.unt.edu
 
-`ERRATA for Revision 3.txt` records identified corrections separately so that the historical thesis document itself remains unchanged.
+`ERRATA for Revision 3.txt` records compiles all corrections made since the original thesis submission into one document.
 
 The work should be interpreted as a **research reconstruction and thesis-scale numerical study**. Historical documentation is incomplete in places, and some geometry and model inputs therefore required reconstruction or inference.
 
